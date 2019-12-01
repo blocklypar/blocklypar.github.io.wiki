@@ -1,4 +1,5 @@
-# BlocklyPar - Games to introduce parallel programming!
+# BlocklyPar
+### Games to introduce parallel programming!
 
 <p align="center" >
   <img src="https://github.com/blocklypar/blocklypar.github.io/blob/master/index/blocklypar.png" width="130"/>
