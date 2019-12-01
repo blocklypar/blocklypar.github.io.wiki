@@ -1,7 +1,7 @@
-## Games to introduce parallel programming!
+## 3 Games to introduce parallel programming!
 <br>
 
-* **Sequential:** a game to introduce a block-based programming language.
+1. **Sequential:** a game to introduce a block-based programming language.
 <p align="center">
 <img src="https://github.com/blocklypar/blocklypar.github.io/blob/master/index/jogo0.png"/ width="130">
 </p>
@@ -9,7 +9,7 @@ Orient the avatar (student) to finish the maze. Programme the student moves by d
 
 ----
 
-* **Introduction to tasks:** a game to present the concept of execution of tasks.
+2. **Introduction to tasks:** a game to present the concept of execution of tasks.
 <p align="center">
   <img src="https://github.com/blocklypar/blocklypar.github.io/blob/master/index/jogo1.png"/ width="130">
 </p>
@@ -17,7 +17,7 @@ Help the student to finish her/his 2 homework tasks before attending the class. 
 
 ----
 
-* **Parallel:** a game to introduce parallel thinking using parallel programming concepts.
+3. **Parallel:** a game to introduce parallel thinking using parallel programming concepts.
 <p align="center">
   <img src="https://github.com/blocklypar/blocklypar.github.io/blob/master/index/jogo2.png"/ width="130">
 </p>
